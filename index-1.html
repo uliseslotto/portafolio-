@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio de Lotto Ulises</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eeeeee;
+            color: black;
+            margin: 20px;
+        }
+
+        h1, h2 {
+            color: #333333;
+        }
+
+        section {
+            background-color: white;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+
+        iframe {
+            max-width: 100%;
+        }
+
+        button {
+            padding: 8px;
+            cursor: pointer;
+        }
+
+        .oculto {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Portafolio de Lotto Ulises</h1>
+
+    <p>Estudiante de Desarrollo y Producción de Videojuegos - UNPAZ</p>
+
+    <hr>
+
+    <h2>Sobre mí</h2>
+
+    <p>
+        Soy estudiante de Desarrollo y Producción de Videojuegos.
+        En este portfolio presento algunos de los proyectos realizados
+        durante mi formación.
+    </p>
+
+    <h2>Proyectos de videojuegos</h2>
+
+    <p>Estos son algunos de los proyectos que desarrollé durante la cursada.</p>
+
+    <hr>
+
+    <section>
+        <h2>Pequeño Metroid - Scratch</h2>
+
+        <p>
+            Juego de exploración y aventura realizado en Scratch
+            mediante programación por bloques.
+        </p>
+
+        <iframe
+            src="https://scratch.mit.edu/projects/1370139676/embed"
+            width="485"
+            height="402"
+            allowfullscreen>
+        </iframe>
+
+        <p>
+            <a href="https://scratch.mit.edu/projects/1370139676">
+                Ver Pequeño Metroid
+            </a>
+        </p>
+
+        <button onclick="mostrarInfo('infoScratch')">
+            Más información
+        </button>
+
+        <p id="infoScratch" class="oculto">
+            En este proyecto utilizamos bloques de programación para
+            controlar personajes, movimientos y acciones dentro del juego.
+        </p>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>Dungeon Crawlers - RPG Maker</h2>
+
+        <p>
+            Juego desarrollado en RPG Maker, basado en la exploración
+            de mazmorras y la aventura.
+        </p>
+
+        <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/AnKF4qTgRJ4"
+            allowfullscreen>
+        </iframe>
+
+        <p>
+            <a href="https://drive.usercontent.google.com/download?id=13pobxBlHuQu2Zb5tqu1PncN-4OdnVVSb&export=download&authuser=0&confirm=t&uuid=ea26ee08-e5f0-440f-9f29-bef47b1d5c34&at=AMrWOn3cU9ai38GKiHGhoKvMzItP%3A1795715334327">
+                Descargar Dungeon Crawlers
+            </a>
+        </p>
+
+        <button onclick="mostrarInfo('infoDungeon')">
+            Más información
+        </button>
+
+        <p id="infoDungeon" class="oculto">
+            El proyecto utiliza mapas, personajes y eventos para crear
+            una experiencia de exploración y aventura.
+        </p>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>Juira Muertos - Godot</h2>
+
+        <p>
+            Juego de supervivencia contra zombis, donde el jugador
+            debe eliminar enemigos antes de que termine el tiempo.
+        </p>
+
+        <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/ZibyH-eE2VM"
+            allowfullscreen>
+        </iframe>
+
+        <p>
+            <a href="https://drive.usercontent.google.com/download?id=1qDUI3FUuWpql7EvHFsyk3FvNSR6zfbKF&export=download&authuser=0&confirm=t&uuid=7226d2d4-7d76-40cb-9f80-47a93f5a0258&at=AMrWOn1W60kIP_jnjsi1CNgByPuH:1795719848639">
+                Descargar Juira Muertos
+            </a>
+        </p>
+
+        <button onclick="mostrarInfo('infoJuira')">
+            Más información
+        </button>
+
+        <p id="infoJuira" class="oculto">
+            El juego cuenta con aparición de zombis, contador de
+            eliminaciones y límite de tiempo.
+        </p>
+    </section>
+
+    <hr>
+
+    <script>
+        function mostrarInfo(id) {
+            let elemento = document.getElementById(id);
+
+            elemento.classList.toggle("oculto");
+        }
+    </script>
+
+</body>
+</html>
